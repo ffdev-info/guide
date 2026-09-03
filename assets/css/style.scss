@@ -1,0 +1,181 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+.copy-code-block {
+  position: relative;
+}
+
+.copy-code-block pre {
+  padding-top: 3rem;
+}
+
+.copy-code-button {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  z-index: 1;
+  padding: 0.25rem 0.5rem;
+  color: #24292f;
+  background-color: #ffffff;
+  border: 1px solid #d1d9e0;
+  border-radius: 6px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.copy-code-button:hover {
+  background-color: #f3f4f6;
+}
+
+@media (prefers-color-scheme: dark) {
+  body,
+  .markdown-body {
+    color: #c9d1d9;
+    background-color: #0d1117;
+  }
+
+  .markdown-body a {
+    color: #58a6ff;
+  }
+
+  .markdown-body table tr {
+    background-color: #0d1117;
+    border-color: #30363d;
+  }
+
+  .markdown-body table tr:nth-child(2n),
+  .markdown-body pre,
+  .markdown-body code {
+    background-color: #161b22;
+  }
+
+  .markdown-body .highlight,
+  .markdown-body .highlight pre {
+    color: #c9d1d9;
+    background-color: #161b22;
+  }
+
+  .markdown-body .highlight .c,
+  .markdown-body .highlight .cd,
+  .markdown-body .highlight .cm,
+  .markdown-body .highlight .cp,
+  .markdown-body .highlight .c1,
+  .markdown-body .highlight .cs,
+  .markdown-body .highlight .gh,
+  .markdown-body .highlight .go,
+  .markdown-body .highlight .gp,
+  .markdown-body .highlight .gu,
+  .markdown-body .highlight .bp,
+  .markdown-body .highlight .w {
+    color: #8b949e;
+  }
+
+  .markdown-body .highlight .err,
+  .markdown-body .highlight .gr,
+  .markdown-body .highlight .gt,
+  .markdown-body .highlight .ne,
+  .markdown-body .highlight .nf,
+  .markdown-body .highlight .nl {
+    color: #ff7b72;
+  }
+
+  .markdown-body .highlight .ge {
+    color: #c9d1d9;
+  }
+
+  .markdown-body .highlight .err,
+  .markdown-body .highlight .gd {
+    background-color: #490202;
+  }
+
+  .markdown-body .highlight .gd {
+    color: #ffa198;
+  }
+
+  .markdown-body .highlight .gi {
+    background-color: #04260f;
+    color: #7ee787;
+  }
+
+  .markdown-body .highlight .kc,
+  .markdown-body .highlight .kd,
+  .markdown-body .highlight .kn,
+  .markdown-body .highlight .kp,
+  .markdown-body .highlight .kr,
+  .markdown-body .highlight .k,
+  .markdown-body .highlight .kv,
+  .markdown-body .highlight .o,
+  .markdown-body .highlight .ow {
+    color: #ff7b72;
+  }
+
+  .markdown-body .highlight .kt,
+  .markdown-body .highlight .nc,
+  .markdown-body .highlight .nd,
+  .markdown-body .highlight .ni,
+  .markdown-body .highlight .nn,
+  .markdown-body .highlight .ss {
+    color: #d2a8ff;
+  }
+
+  .markdown-body .highlight .mf,
+  .markdown-body .highlight .mh,
+  .markdown-body .highlight .il,
+  .markdown-body .highlight .mi,
+  .markdown-body .highlight .mo,
+  .markdown-body .highlight .m,
+  .markdown-body .highlight .mb,
+  .markdown-body .highlight .mx {
+    color: #79c0ff;
+  }
+
+  .markdown-body .highlight .sb,
+  .markdown-body .highlight .sc,
+  .markdown-body .highlight .sd,
+  .markdown-body .highlight .s2,
+  .markdown-body .highlight .se,
+  .markdown-body .highlight .sh,
+  .markdown-body .highlight .si,
+  .markdown-body .highlight .sx,
+  .markdown-body .highlight .s1,
+  .markdown-body .highlight .s {
+    color: #a5d6ff;
+  }
+
+  .markdown-body .highlight .na,
+  .markdown-body .highlight .nb,
+  .markdown-body .highlight .no,
+  .markdown-body .highlight .vc,
+  .markdown-body .highlight .vg,
+  .markdown-body .highlight .vi,
+  .markdown-body .highlight .nv {
+    color: #79c0ff;
+  }
+
+  .markdown-body .highlight .nt,
+  .markdown-body .highlight .sr {
+    color: #7ee787;
+  }
+
+  .markdown-body th,
+  .markdown-body td {
+    border-color: #30363d;
+  }
+
+  .markdown-body blockquote {
+    color: #8b949e;
+    border-left-color: #30363d;
+  }
+
+  .copy-code-button {
+    color: #c9d1d9;
+    background-color: #161b22;
+    border-color: #30363d;
+  }
+
+  .copy-code-button:hover {
+    background-color: #30363d;
+  }
+}

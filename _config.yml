@@ -1,0 +1,16 @@
+theme: jekyll-theme-primer
+
+github:
+  private: false
+  license:
+    name: CC0
+  source:
+    branch: "main"
+    path: "/"
+  repository_url: "https://github.com/ffdev-info/pronom-signature-guide"
+
+title: PRONOM signature file technical guide
+description: >
+    A technical guide to PRONOM signature files and how they are
+    constructed when you have identified your file format
+    signatures to include in them.

@@ -1,0 +1,19 @@
+Source for the diagram, downloaded via https://mermaid.live/
+
+```mermaid
+flowchart TD
+    input["Input file"] --> identify["Identify Container Object"]
+    identify --> gzip{"GZIP (x-fmt/266)"}
+    gzip -->|Yes| matchContainer["Match against container signatures"]
+    gzip -->|No| ole2{"OLE2 File (fmt/111)"}
+    ole2 -->|Yes| matchContainer["Match against container signatures"]
+    ole2 -->|No| zip{"ZIP File (x-fmt/263)"}
+    zip -->|Yes| matchContainer
+    zip -->|No| ooxml{"OOXML (fmt/189)"}
+    ooxml -->|Yes| matchContainer
+    ooxml -->|No| matchStandard["Match standard signatures"]
+    matchContainer --> matchC["Match paths (OLE2/ZIP), and/or bytesequences (OLE2/ZIP/GZIP)"]
+    matchStandard --> matchS["Match bytesequences (all other files)"]
+    matchC --> return["Return identification"]
+    matchS --> return
+```
