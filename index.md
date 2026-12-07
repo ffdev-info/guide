@@ -138,18 +138,18 @@ PRONOM has the following syntax.
 | Byte range `[a:b]` | The next byte will be within the range specified | `A1B2C3D4[A4:B0]E5` |
 | NOT sequence: `[!a]` | The following byte value is not this byte | `A1B2C3D4\[!E5]F6` |
 | Wildcard with infinite range: `{m-*}` | The following sequence will appear minimally after the first value specified, but otherwise anywhere else in the file | `A1B2C3D4{4-*}E5F6A7B8` |
-| Single wildcard: `??` | The following byte may have any value. This is functionally equivalent to {1} | `A1B2C3D4??E5F6A7B8` |
+| Single wildcard: `??` | The following byte may have any value. This is functionally equivalent to `{1}` | `A1B2C3D4??E5F6A7B8` |
 | NOT Byte range `[!a:b]` | The next byte will not be within the range specified | `A1B2C3D4[!A4:B0]E5` |
 
 ## PRONOM positions
 
 PRONOM signatures work from an offset at one of three positions:
 
-* BOF: Beginning Of File - the signature sequence starts at, or near the
+* Beginning Of File (BOF) - the signature sequence starts at, or near the
 beginning of the file
-* EOF: End Of File - the signature sequence starts at, or near the end
+* End Of File (EOF) - the signature sequence starts at, or near the end
 of the file
-* VAR: Variable - the signature sequence may be found anywhere within the file
+* Variable (VAR) - the signature sequence may be found anywhere within the file
 * Offset - the position, relative to the BOF, or EOF, where the sequence
 begins. 0 is default, meaning no offset. Since an offset of 0 means
 ‘starting from the first byte’, an offset of 4 means ‘starting from the
