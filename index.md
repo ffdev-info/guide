@@ -925,11 +925,12 @@ Bytestream
 : A bytestream is any given length of contiguous bytes. A file, end-to-end
 could be considered a bytestream.
 
-False-positive / synonym collision
+False-positive
 : A false-positive is an incorrect identification for something, e.g.
 a an email containing a logo created using Scalable Vector Graphics being
 identified as Scalable Vector Graphics and an email format, where it
-should only resolve to the latter, i.e. an email. **Synonym:** collision.
+should only resolve to the latter, i.e. an email.
+: **Synonym:** collision.
 
 File format identification tool, e.g. DROID Siegfried, FIDO
 : A file format identification tool has the ability to read digital files
@@ -941,7 +942,7 @@ File format signature
 : A file format signature is a PRONOM regular expression that describes
 the anticipated byte sequences and variations that describe a specific
 file format, e.g. OLE2 begins with the signature `D0CF11E0`.
-**Synonym:** magic number,
+: **Synonym:** magic number,
 
 GZIP
 : A compression scheme/file format for singular bytestreams. Other files
@@ -979,7 +980,7 @@ language that describes how its own structures should match against
 alphanumeric streams of bytes. The language describes sets of characters
 and provides users with the ability to declare variable sequences as
 optional, variable, or even assert that something should not be there.
- **Related:** PRONOM regular expression, PRONOM regex.
+: **Related:** PRONOM regular expression, PRONOM regex.
 
 Semantics
 : Describes the meaning of a given set of instructions.
@@ -993,11 +994,11 @@ Wildcard
 that should appear in a specific position, or an entire set of unknown
 or variable values occupying an unspecified set of positions.
 
-Zip
-: A compression format for a single, or set of files. A zip file is a
-container or "aggregate" that can store information about files and
-directories that can be retrieved and stored on a file system as-was
-compressed originally.
+ZIP
+: A compression format for a single file, or set of files including
+directories. A zip file is a container or "aggregate" that can store
+information about files and directories that can be retrieved and
+stored on a file system as-was compressed originally.
 
 ## Credits
 
