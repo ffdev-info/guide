@@ -228,24 +228,51 @@ process of creating software that implements these as standards.
 
 ### XML
 
-[w3schools][w3schools-xml-1] provides a simple and effective introduction
-to XML.
+The topic of XML is a large one, but [w3schools][w3schools-xml-1] provides
+a simple and effective introduction to the format.
 
-In the text below we will keep it simple, but refer to some aspects:
+In the remainder of this guide, to keep things simple, we
+will refer to some specific features that help describe what we
+are looking at when we look at a signature file.
 
-* Elements, surrounded by angle `<, >` brackets. are the primary structural
-components of an XML file. There is always a single top-level element, a
-_container_, and within that container are more pairs of elements
+* **Elements**, surrounded by angle `<, >` brackets. are the primary
+structural components of an XML file. There is always a single top-level
+element, a _container_, and within that container are more pairs of elements
 which can be nested, or not nested, depending on what is being described.
 All elements have a label and come in pairs that open and close them.
 Closing is done with a forward slash, so to open and close an element
-with the label "tag", we would write: `<tag>content</tag>`.
-* Attributes, are properties of elements, and appear in opening elements
-only, e.g. `<tag attribute="i am an attribute">`.
-* Values, are the contents of elements. Elements can contain other elements,
-these are called leaves or children. Elements can also contain
+with the label "tag", we would write:
+
+```xml
+<tag>content</tag>
+```
+
+* **Attributes**, are properties of elements, and appear in opening elements
+only, e.g.
+
+```xml
+<tag attribute="i am an attribute">
+    content
+</tag>
+```
+
+* **Values**, are the contents of elements. Elements can contain other
+elements, these are called leaves or children. Elements can also contain
 alphanumeric characters depending on what is being modeled, e.g.
-`<tag>these alphanumeric characters mean something</tag>`.
+
+```xml
+<tag>
+    these alphanumeric characters are the value of the "tag" element
+</tag>
+```
+
+```xml
+<tag>
+    <nested-element>
+        these alphanumeric characters are the value of "nested-element"
+    </nested-element>
+</tag>
+```
 
 [w3schools-xml-1]: https://www.w3schools.com/xml/
 
