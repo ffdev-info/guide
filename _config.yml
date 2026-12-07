@@ -7,9 +7,9 @@ github:
   source:
     branch: "main"
     path: "/"
-  repository_url: "https://github.com/ffdev-info/pronom-signature-guide"
+  repository_url: "https://github.com/ffdev-info/stg"
 
-title: PRONOM signature file technical guide
+title: PRONOM signature file technical guide (PRONOM STG)
 description: >
     A technical guide to PRONOM signature files and how they are
     constructed when you have identified your file format
