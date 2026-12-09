@@ -1,42 +1,12 @@
+---
+layout: sidebar
+---
+
 A technical guide to PRONOM signature files and how they are
 constructed when you have identified your file format signatures
 to include in them.
 
-## Table of contents
-
-- [Introduction](#introduction)
-- [Background](#background)
-- [Syntax](#syntax)
-- [Semantics](#semantics)
-- [PRONOM syntax](#pronom-syntax)
-- [PRONOM positions](#pronom-positions)
-  - [Position examples](#position-examples)
-- [PRONOM semantics](#pronom-semantics)
-- [PRONOM signature files](#pronom-signature-files)
-  - [XML](#xml)
-  - [Standard signature files](#standard-signature-files)
-  - [Container signature files](#container-signature-files)
-- [Templates for DROID](#templates-for-droid)
-  - [Standard signature files](#standard-signature-files)
-  - [Container signature files](#container-signature-files)
-- [Worked examples](#worked-examples)
-  - [Standard signature example](#standard-signature-example)
-  - [Container signature examples](#container-signature-examples)
-- [Identification workflow](#identification-workflow)
-- [Use in DROID](#use-in-droid)
-- [Use in ROY](#use-in-roy)
-- [Production examples](#production-examples)
-- [Signature development utility](#signature-development-utility)
-- [Cheatsheet](#cheatsheet)
-  - [PRONOM terms, basic syntax and data model](#pronom-terms-basic-syntax-and-data-model)
-- [What next?](#what-next)
-- [Searching for a signature](#searching-for-a-signature)
-- [Contributing to this guide](#contributing-to-this-guide)
-- [Glossary](#glossary)
-- [Credits](#credits)
-- [Informative references](#informative-references)
-
-<!-- via: https://luciopaiva.com/markdown-toc/ -->
+<!-- For a ToC: https://luciopaiva.com/markdown-toc/ -->
 
 ## Introduction
 
