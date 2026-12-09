@@ -1,3 +1,7 @@
+---
+layout: sidebar
+---
+
 A technical guide to PRONOM signature files and how they are
 constructed when you have identified your file format signatures
 to include in them.
