@@ -61,7 +61,7 @@ construct them. Before that, we must talk about something called syntax.
 
 ## Syntax
 
-Syntax is described in the written language as the set of rules that describe
+Syntax is described in written language as the set of rules that describe
 how words and phrases are arranged to make well-formed sentences. Syntax is
 one of the foundations of language and one of the keys to being able to express
 oneself well.
@@ -88,11 +88,11 @@ In PRONOM, the result is a set of instructions for identifying runs of
 bytes at calculable positions in a file that must or must not exist.
 If everything matches, we can say...
 
-> *" This file conforms to what is described in this signature's syntax. As such, this file is of the type described by this signature.*
+> *"This file conforms to what is described in this signature's syntax. As such, this file is of the type described by this signature."*
 
-We refer to PRONOM's syntax and PRONOM's semantics as a file format signature,
-and this is interchangeable with the term PRONOM regular expression, or
-PRONOM regex.
+PRONOM's syntax and PRONOM's semantics together constitute the file format 
+signature, and this is used synonymously with the terms PRONOM regular 
+expression, or PRONOM regex. 
 
 ## PRONOM syntax
 
@@ -226,8 +226,7 @@ only, e.g.
 </tag>
 ```
 
-* **Values**, are the contents of elements. Elements can contain other
-elements, these are called leaves or children. Elements can also contain
+* **Values** are the contents of elements. Elements can contain
 alphanumeric characters depending on what is being modeled, e.g.
 
 ```xml
@@ -235,6 +234,7 @@ alphanumeric characters depending on what is being modeled, e.g.
     these alphanumeric characters are the value of the "tag" element
 </tag>
 ```
+Elements can contain other elements, these are called leaves or children. 
 
 ```xml
 <tag>
@@ -261,16 +261,18 @@ in a case where multiple patterns are required to describe complex variants
 of any particular file format.
 
 An example in PRONOM might be Acrobat PDF/A - Portable Document Format
-[(fmt/95)][fmt-95]. Two
+(fmt/95). Two
 "InternalSignature" containers are used to describe two complex sets of
-byte sequences as PRONOM regex. See: [fmt/95 on GitHub][fmt-95].
+byte sequences as PRONOM regex. See: [fmt/95 on GitHub (json)][fmt-95] / 
+[fmt/95 (PRONOM xml signature file)].
 
 [fmt-95]: https://github.com/nationalarchives/pronom/blob/fc9cb4b2620cb2624eacac382bae602f69156b4a/signatures/fmt/95.json#L32-L80
+[fmt-95-xml]: https://pronom.nationalarchives.gov.uk/fmt/95.xml
 
 The following table describes the primary elements of the XML file in more
 detail.
 
-| Type    | Name                          | Relations                              | Cardinality                                                                                                                                                                                       |                        |
+| Type    | Name                          | Relations                              | Note                                                                                                                                                                                              | Cardinality            |
 |---------|-------------------------------|----------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------|
 | Element | `InternalSignatureCollection` | Child of **`FFSignatureFile`**         | A collection of standard signatures as described in PRONOM                                                                                                                                        | Cardinality: 1         |
 | Element | `InternalSignature`           | Child of `InternalSignatureCollection` | Describes sets of sequences specific to a PRONOM record and describes an internal ID to enable a mapping between `InternalSignature` and `FileFormat`                                             | Cardinality: 1 to many |
@@ -283,7 +285,7 @@ are commonly known as false-positives, e.g. a less-precise identification,
 e.g. identifying XML over, or _as well as_ Scalable Vector Graphics (SVG)
 which is written in XML.
 
-| Type    | Name                                          | Relations                                                                                                                                              | Cardinality                                                                                                                                                                                       |                        |
+| Type    | Name                          | Relations                              | Note                                                                                                                                                                                              | Cardinality            |
 |---------|-----------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------|
 | Element | `InternalSignatureID` | Child of `FileFormat` | Connects file format metadata to internal signatures                                                                                                  | Cardinality: repeatable |
 | Element | `Extension` | Child of `FileFormat`           | Provides extension metadata about a file format for "extension-only" identification                                                                    | Cardinality: repeatable |
@@ -353,7 +355,7 @@ files to try and match files against.
 The primary elements of a container signature file are described in the
 following table:
 
-| Type    | Name                  | Relations                                | Cardinality                                                                                                                                  |                          |
+| Type    | Name                          | Relations                              | Note                                                                                                                                                                                              | Cardinality            |
 |---------|-----------------------|------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------|--------------------------|
 | Element | `ContainerSignatures` | Child of **`ContainerSignatureMapping`** | XML container element capturing sets of container signature patterns                                                                         | Cardinality: 1           |
 | Element | `ContainerSignature`  | Child of **`ContainerSignatures`**      | Provides the information (optional paths and optional byte sequences) that must exist in order to be able to identify a container file type.  | Cardinality: repeatable  |
@@ -929,7 +931,7 @@ identified as Scalable Vector Graphics and an email format, where it
 should only resolve to the latter, i.e. an email.
 : **Synonym:** collision.
 
-File format identification tool, e.g. DROID Siegfried, FIDO
+File format identification tool, e.g. DROID, Siegfried, FIDO
 : A file format identification tool has the ability to read digital files
 and understand their structure to determine a file format identification.
 DROID, Siegfried, and FIDO all make use of PRONOM signatures where other
@@ -939,7 +941,7 @@ File format signature
 : A file format signature is a PRONOM regular expression that describes
 the anticipated byte sequences and variations that describe a specific
 file format, e.g. OLE2 begins with the signature `D0CF11E0`.
-: **Synonym:** magic number,
+: **Synonyms:** magic number, magic bytes
 
 GZIP
 : A compression scheme/file format for singular bytestreams. Other files
